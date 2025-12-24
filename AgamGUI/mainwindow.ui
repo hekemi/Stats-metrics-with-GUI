@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QSplitter" name="splitter">
+      <property name="sizePolicy">
+       <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+        <horstretch>0</horstretch>
+        <verstretch>0</verstretch>
+       </sizepolicy>
+      </property>
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+      <widget class="QWidget" name="gridLayoutWidget">
+       <layout class="QGridLayout" name="gridLayout">
+        <item row="0" column="0">
+         <widget class="QTreeWidget" name="treeMethods">
+          <attribute name="headerVisible">
+           <bool>false</bool>
+          </attribute>
+          <column>
+           <property name="text">
+            <string>1</string>
+           </property>
+          </column>
+          <item>
+           <property name="text">
+            <string>Статистический анализ</string>
+           </property>
+           <item>
+            <property name="text">
+             <string>Статистическое оценивание</string>
+            </property>
+            <item>
+             <property name="text">
+              <string>Параметрические методы</string>
+             </property>
+             <item>
+              <property name="text">
+               <string>Метод наименьших квадратов</string>
+              </property>
+              <item>
+               <property name="text">
+                <string>Нормальное распределение</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>Распределение Вейбулла</string>
+               </property>
+              </item>
+             </item>
+             <item>
+              <property name="text">
+               <string>Метод максимального правдоподобия</string>
+              </property>
+              <item>
+               <property name="text">
+                <string>Нормальное распределение</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>Распределение Вейбулла</string>
+               </property>
+              </item>
+             </item>
+            </item>
+           </item>
+           <item>
+            <property name="text">
+             <string>Проверка статистических гипотез</string>
+            </property>
+            <item>
+             <property name="text">
+              <string>Параметрические методы</string>
+             </property>
+             <item>
+              <property name="text">
+               <string>Критерии аномальности</string>
+              </property>
+              <item>
+               <property name="text">
+                <string>Критерий Граббса</string>
+               </property>
+              </item>
+             </item>
+             <item>
+              <property name="text">
+               <string>Критерии однородности</string>
+              </property>
+              <item>
+               <property name="text">
+                <string>Критерий Стьюдента-Фишера</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>Однофакторный дисперсионный анализ</string>
+               </property>
+              </item>
+             </item>
+             <item>
+              <property name="text">
+               <string>Критерии согласия</string>
+              </property>
+              <item>
+               <property name="text">
+                <string>Критерий Шапиро-Уилка</string>
+               </property>
+              </item>
+             </item>
+            </item>
+            <item>
+             <property name="text">
+              <string>Непараметрические методы</string>
+             </property>
+             <item>
+              <property name="text">
+               <string>Ранговые суммы Уилкоксона</string>
+              </property>
+             </item>
+            </item>
+           </item>
+          </item>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="gridLayoutWidget_2">
+       <layout class="QGridLayout" name="gridLayout_2">
+        <item row="0" column="0">
+         <widget class="QTabWidget" name="tabWidget">
+          <property name="currentIndex">
+           <number>1</number>
+          </property>
+          <widget class="QWidget" name="tab">
+           <attribute name="title">
+            <string>Результат</string>
+           </attribute>
+           <widget class="QWidget" name="verticalLayoutWidget">
+            <property name="geometry">
+             <rect>
+              <x>0</x>
+              <y>0</y>
+              <width>381</width>
+              <height>221</height>
+             </rect>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_2">
+             <item>
+              <widget class="QPlainTextEdit" name="plainTextEditResults"/>
+             </item>
+            </layout>
+           </widget>
+          </widget>
+          <widget class="QWidget" name="tab_2">
+           <attribute name="title">
+            <string>INP</string>
+           </attribute>
+           <widget class="QWidget" name="verticalLayoutWidget_2">
+            <property name="geometry">
+             <rect>
+              <x>0</x>
+              <y>0</y>
+              <width>381</width>
+              <height>371</height>
+             </rect>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_3">
+             <item>
+              <widget class="QPlainTextEdit" name="plainTextEditINP"/>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btnSaveINP">
+               <property name="text">
+                <string>Сохранить INP</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLabel" name="lblINPStatus">
+               <property name="text">
+                <string/>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </widget>
+          <widget class="QWidget" name="tab_3">
+           <attribute name="title">
+            <string>OUT</string>
+           </attribute>
+           <widget class="QWidget" name="verticalLayoutWidget_3">
+            <property name="geometry">
+             <rect>
+              <x>0</x>
+              <y>0</y>
+              <width>381</width>
+              <height>321</height>
+             </rect>
+            </property>
+            <layout class="QVBoxLayout" name="verticalLayout_4">
+             <item>
+              <widget class="QPlainTextEdit" name="plainTextEditOUT"/>
+             </item>
+            </layout>
+           </widget>
+          </widget>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>19</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="actionRun"/>
+   <addaction name="actionShowINP"/>
+   <addaction name="actionShowOUT"/>
+   <addaction name="actionClear"/>
+  </widget>
+  <action name="actionRun">
+   <property name="icon">
+    <iconset theme="appointment-missed"/>
+   </property>
+   <property name="text">
+    <string>Выполнить</string>
+   </property>
+  </action>
+  <action name="actionShowINP">
+   <property name="text">
+    <string>Показать INP</string>
+   </property>
+  </action>
+  <action name="actionShowOUT">
+   <property name="text">
+    <string>Показать OUT</string>
+   </property>
+  </action>
+  <action name="actionClear">
+   <property name="text">
+    <string>Очистить</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

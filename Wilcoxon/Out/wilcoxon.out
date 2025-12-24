@@ -1,0 +1,11 @@
+Sample 1 size: 15
+Sample 2 size: 15
+Sum of ranks for sample 1 (R1): 239.0000
+Sum of ranks for sample 2 (R2): 226.0000
+U1 statistic: 119.0000
+U2 statistic: 106.0000
+U-statistic (min(U1, U2)): 106.0000
+W1: 0.2903
+W1': 0.2169
+Critical interval for W: [240.8293; 249.2679]
+Decision (two-sided, alpha = 0.0500): H0 is rejected
